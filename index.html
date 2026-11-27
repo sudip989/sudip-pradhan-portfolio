@@ -1,0 +1,1553 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Sudip Pradhan - B.Tech CSBS student and aspiring Python Full Stack Developer. Explore my projects, skills, internship experience and research.">
+
+    <meta name="keywords"
+        content="Sudip Pradhan, Python Developer, Python Full Stack Developer, Django, PostgreSQL, Portfolio">
+
+    <meta name="author" content="Sudip Pradhan">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sudip Pradhan | Python Full Stack Developer">
+    <meta property="og:description"
+        content="Explore Sudip Pradhan's projects, technical skills, internship experience and research.">
+    <meta property="og:type" content="website">
+
+    <meta name="theme-color" content="#070914">
+
+    <title>Sudip Pradhan | Python Full Stack Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23070914'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2300e5ff'%3ES%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GSAP -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+
+    <!-- ============================================
+         BACKGROUND EFFECTS
+    ============================================= -->
+
+    <div class="background-grid"></div>
+
+    <canvas id="three-bg" aria-hidden="true"></canvas>
+
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
+
+
+    <!-- ============================================
+         NAVIGATION
+    ============================================= -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            SUDIP<span>.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#research">Research</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <a href="#contact" class="nav-button">
+            Let's Talk <span>↗</span>
+        </a>
+
+    </header>
+
+
+    <main id="main-content">
+
+
+        <!-- ============================================
+             HERO SECTION
+        ============================================= -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    AVAILABLE FOR LEARNING & OPPORTUNITIES
+                </div>
+
+                <h1 class="hero-title">
+
+                    <span class="hero-intro">
+                        Hi, I'm
+                        <span class="gradient-text hero-name">Sudip Pradhan.</span>
+                    </span>
+
+                    <span class="hero-role">
+                        Aspiring Python<br>Full Stack Developer.
+                    </span>
+
+                </h1>
+
+                <p class="hero-description">
+                    I am a Computer Science and Business Systems undergraduate
+                    passionate about building practical applications,
+                    learning new technologies, and solving problems through code.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="assets/resume.pdf"
+                        class="btn-secondary"
+                        download="Sudip_Pradhan_CV.pdf">
+
+                        Download CV <span>↓</span>
+
+                    </a>
+
+                </div>
+
+                <div class="hero-socials">
+
+                    <a href="https://github.com/sudip989"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub ↗
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sudip-pradhan-s05022005/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        LinkedIn ↗
+
+                    </a>
+
+                    <a href="mailto:pradhansudip576@gmail.com">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Decorative 3D Area -->
+
+            <div class="hero-decoration" aria-hidden="true">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="core">
+                    <span>&lt;/&gt;</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-footer">
+
+                <span>BASED IN INDIA</span>
+
+                <span>BUILDING. LEARNING. IMPROVING.</span>
+
+                <a href="#about">
+                    SCROLL TO EXPLORE ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             TECHNOLOGY STRIP
+        ============================================= -->
+
+        <section class="tech-strip" aria-label="Technologies">
+
+            <div class="tech-strip-content">
+
+                <span>PYTHON</span>
+                <span>JAVA</span>
+                <span>POSTGRESQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JAVASCRIPT</span>
+                <span>GIT & GITHUB</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             ABOUT SECTION
+        ============================================= -->
+
+        <section class="about-section section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-label">01 / ABOUT ME</span>
+
+                <h2>
+                    A little about <span class="gradient-text">my journey.</span>
+                </h2>
+
+                <p>
+                    Getting better at building things, one project at a time.
+                </p>
+
+            </div>
+
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        I'm a developer who enjoys
+                        <span class="gradient-text">learning by building.</span>
+                    </h3>
+
+                    <p>
+                        I am currently pursuing a Bachelor of Technology in
+                        Computer Science and Business Systems (CSBS) at
+                        Techno India University.
+                    </p>
+
+                    <p>
+                        My primary development interest is Python Full Stack
+                        Development. I am strengthening my programming,
+                        database, and web development fundamentals while
+                        building practical projects.
+                    </p>
+
+                    <p>
+                        I enjoy exploring software development concepts,
+                        understanding how systems work, and turning ideas
+                        into functional applications.
+                    </p>
+
+
+                    <div class="education-card">
+
+                        <div class="education-icon">
+                            🎓
+                        </div>
+
+                        <div>
+
+                            <h4>B.Tech - Computer Science and Business Systems</h4>
+
+                            <p>Techno India University</p>
+
+                            <span>2023 - 2027</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-visual">
+
+                    <div class="profile-card">
+
+                        <div class="profile-card-top">
+
+                            <span class="profile-dot"></span>
+                            <span class="profile-dot"></span>
+                            <span class="profile-dot"></span>
+
+                        </div>
+
+                        <div class="profile-card-content">
+
+                            <span class="code-label">DEVELOPER PROFILE</span>
+
+                            <h3>Sudip Pradhan</h3>
+
+                            <p>Python Full Stack Development Enthusiast</p>
+
+                            <div class="profile-divider"></div>
+
+                            <div class="profile-info">
+                                <span>Education</span>
+                                <strong>B.Tech CSBS</strong>
+                            </div>
+
+                            <div class="profile-info">
+                                <span>University</span>
+                                <strong>Techno India University</strong>
+                            </div>
+
+                            <div class="profile-info">
+                                <span>Primary Language</span>
+                                <strong>Python</strong>
+                            </div>
+
+                            <div class="profile-info">
+                                <span>Database</span>
+                                <strong>PostgreSQL</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-code code-one">
+                        Python
+                    </div>
+
+                    <div class="floating-code code-two">
+                        SQL
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             SKILLS SECTION
+        ============================================= -->
+
+        <section class="skills-section section" id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-label">02 / TECHNOLOGIES</span>
+
+                <h2>
+                    Tools I use to <span class="gradient-text">build.</span>
+                </h2>
+
+                <p>
+                    Technologies and concepts I have worked with
+                    or am currently learning.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+
+                <!-- Programming -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">⌨</div>
+                        <span class="skill-number">01</span>
+
+                    </div>
+
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">C</span>
+                        <span class="skill-item">C++</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        PROGRAMMING
+                    </div>
+
+                </div>
+
+
+                <!-- Web Development -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">🌐</div>
+                        <span class="skill-number">02</span>
+
+                    </div>
+
+                    <h3>Web Development</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">HTML</span>
+                        <span class="skill-item">CSS</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">Django - Learning</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        FRONTEND & BACKEND LEARNING
+                    </div>
+
+                </div>
+
+
+                <!-- Database -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">▤</div>
+                        <span class="skill-number">03</span>
+
+                    </div>
+
+                    <h3>Database Management</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">DBMS</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        DATABASE
+                    </div>
+
+                </div>
+
+
+                <!-- Core CS -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">⌘</div>
+                        <span class="skill-number">04</span>
+
+                    </div>
+
+                    <h3>Computer Science</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">Data Structures</span>
+                        <span class="skill-item">Algorithms</span>
+                        <span class="skill-item">Computer Networks</span>
+                        <span class="skill-item">OOP</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        FUNDAMENTALS
+                    </div>
+
+                </div>
+
+
+                <!-- Tools -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">⚙</div>
+                        <span class="skill-number">05</span>
+
+                    </div>
+
+                    <h3>Developer Tools</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">GitHub</span>
+                        <span class="skill-item">VS Code</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        DEVELOPMENT TOOLS
+                    </div>
+
+                </div>
+
+
+                <!-- Other -->
+
+                <div class="skill-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-icon">✦</div>
+                        <span class="skill-number">06</span>
+
+                    </div>
+
+                    <h3>Additional Knowledge</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill-item">JSON</span>
+                        <span class="skill-item">CSV</span>
+                        <span class="skill-item">REST API Concepts</span>
+                        <span class="skill-item">Unit Testing</span>
+
+                    </div>
+
+                    <div class="skill-card-footer">
+                        PRACTICAL LEARNING
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skills-note">
+
+                <span>✦</span>
+
+                Always learning, experimenting, and improving my technical skills.
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             PROJECTS SECTION
+        ============================================= -->
+
+        <section class="projects-section section" id="projects">
+
+            <div class="section-heading">
+
+                <span class="section-label">03 / SELECTED WORK</span>
+
+                <h2>
+                    Projects I've <span class="gradient-text">built.</span>
+                </h2>
+
+                <p>
+                    Practical applications that demonstrate my
+                    programming and problem-solving skills.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+
+                <!-- PROJECT 1 -->
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <div class="database-cylinder">
+
+                            <div class="database-top"></div>
+                            <div class="database-line"></div>
+                            <div class="database-line"></div>
+                            <div class="database-line"></div>
+
+                        </div>
+
+                        <span class="project-category">
+                            DATABASE PROJECT
+                        </span>
+
+                    </div>
+
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span>01 / DATABASE</span>
+                            <span>ONGOING</span>
+
+                        </div>
+
+                        <h3>Library Management Database</h3>
+
+                        <p>
+                            A relational database project developed using
+                            Python and PostgreSQL to manage books, authors,
+                            members, and borrowing records.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>SQL</span>
+
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://github.com/sudip989/Library-Management-Database"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                GitHub Repository ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <div class="book-stack">
+
+                            <div class="book book-one"></div>
+                            <div class="book book-two"></div>
+                            <div class="book book-three"></div>
+
+                        </div>
+
+                        <span class="project-category">
+                            PYTHON PROJECT
+                        </span>
+
+                    </div>
+
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span>02 / APPLICATION</span>
+                            <span>COMPLETED</span>
+
+                        </div>
+
+                        <h3>Personal Library & Reading Tracker</h3>
+
+                        <p>
+                            A Python CLI application for managing a personal
+                            book collection, tracking reading progress,
+                            searching, filtering, sorting, and exporting
+                            book records to CSV.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Python</span>
+                            <span>OOP</span>
+                            <span>JSON</span>
+                            <span>CSV</span>
+
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://github.com/sudip989/Personal-Library-Reading-Tracker"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                GitHub Repository ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <div class="task-window">
+
+                            <div class="task-window-header">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="task-row">
+                                <span>✓</span>
+                                <div></div>
+                            </div>
+
+                            <div class="task-row">
+                                <span>✓</span>
+                                <div></div>
+                            </div>
+
+                            <div class="task-row">
+                                <span>○</span>
+                                <div></div>
+                            </div>
+
+                            <div class="task-row">
+                                <span>○</span>
+                                <div></div>
+                            </div>
+
+                        </div>
+
+                        <span class="project-category">
+                            CLI APPLICATION
+                        </span>
+
+                    </div>
+
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span>03 / APPLICATION</span>
+                            <span>COMPLETED</span>
+
+                        </div>
+
+                        <h3>Task Manager CLI</h3>
+
+                        <p>
+                            A command-line task management application
+                            featuring task creation, updating, deletion,
+                            completion tracking, and task status management
+                            using JSON storage.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Python</span>
+                            <span>JSON</span>
+                            <span>CRUD</span>
+                            <span>OOP</span>
+
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://github.com/sudip989"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View GitHub Profile ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="projects-footer">
+
+                <a href="https://github.com/sudip989"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Explore More on GitHub ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             EXPERIENCE SECTION
+        ============================================= -->
+
+        <section class="experience-section section" id="experience">
+
+            <div class="section-heading">
+
+                <span class="section-label">04 / EXPERIENCE</span>
+
+                <h2>
+                    My professional <span class="gradient-text">journey.</span>
+                </h2>
+
+                <p>
+                    Learning through practical experience and industry exposure.
+                </p>
+
+            </div>
+
+
+            <div class="experience-timeline">
+
+                <div class="timeline-line"></div>
+
+
+                <article class="experience-card">
+
+                    <div class="experience-date">
+
+                        <span>OCT 2025 - DEC 2025</span>
+                        <span>10 WEEKS</span>
+
+                    </div>
+
+
+                    <div class="experience-main">
+
+                        <span class="experience-type">
+                            VIRTUAL INTERNSHIP
+                        </span>
+
+                        <h3>Android Developer Virtual Intern</h3>
+
+                        <h4>EduSkills</h4>
+
+                        <p>
+                            Completed a 10-week virtual internship under the
+                            India Edu Program in collaboration with
+                            Google for Developers.
+                        </p>
+
+                        <p>
+                            Gained exposure to Android application development,
+                            mobile app architecture, UI/UX design, and
+                            application testing.
+                        </p>
+
+
+                        <div class="experience-tags">
+
+                            <span>Android Development</span>
+                            <span>Mobile Applications</span>
+                            <span>UI/UX</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <div class="experience-highlights">
+
+                    <div class="highlight-item">
+                        <span>01</span>
+                        <p>10-week virtual internship</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span>02</span>
+                        <p>Google for Developers collaboration</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span>03</span>
+                        <p>Practical exposure to Android development</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             RESEARCH SECTION
+        ============================================= -->
+
+        <section class="research-section section" id="research">
+
+            <div class="section-heading">
+
+                <span class="section-label">05 / RESEARCH</span>
+
+                <h2>
+                    Exploring ideas beyond <span class="gradient-text">code.</span>
+                </h2>
+
+                <p>
+                    Academic research focused on secure communication
+                    in decentralized networks.
+                </p>
+
+            </div>
+
+
+            <article class="research-card">
+
+                <div class="research-content">
+
+                    <div class="research-meta">
+
+                        <span>ACADEMIC RESEARCH</span>
+                        <span>IEEE CICN-2026</span>
+
+                    </div>
+
+
+                    <h3>
+                        Applying Temporal Leash for Secure Key Exchange
+                        in Decentralized Network
+                    </h3>
+
+
+                    <p>
+                        Developed and evaluated a hybrid cryptographic
+                        approach combining Shamir's Secret Sharing,
+                        Diffie-Hellman key exchange, and Temporal Leash
+                        for secure decentralized communication.
+                    </p>
+
+
+                    <div class="research-details">
+
+                        <div class="research-detail">
+
+                            <span>01</span>
+
+                            <div>
+                                <strong>Shamir's Secret Sharing</strong>
+                                <p>Threshold-based secret distribution.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="research-detail">
+
+                            <span>02</span>
+
+                            <div>
+                                <strong>Diffie-Hellman</strong>
+                                <p>Secure key establishment mechanism.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="research-detail">
+
+                            <span>03</span>
+
+                            <div>
+                                <strong>Temporal Leash</strong>
+                                <p>Time-based protection concept.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="research-tags">
+
+                        <span>Python</span>
+                        <span>Cryptography</span>
+                        <span>Secure Key Exchange</span>
+                        <span>Decentralized Networks</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="research-visual" aria-hidden="true">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="research-node node-one">
+                        SSS
+                    </div>
+
+                    <div class="research-node node-two">
+                        DH
+                    </div>
+
+                    <div class="research-node node-three">
+                        TL
+                    </div>
+
+                    <div class="research-center">
+                        🔐
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <div class="research-footer">
+
+                <span>RESEARCH PRESENTATION</span>
+                <span>IEEE CICN-2026</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             HOBBIES & INTERESTS SECTION
+        ============================================= -->
+
+        <section class="hobbies-section section" id="hobbies">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    06 / BEYOND THE CODE
+                </span>
+
+                <h2>
+                    Life beyond
+                    <span class="gradient-text">technology.</span>
+                </h2>
+
+                <p>
+                    A few things that inspire me, keep me curious,
+                    and help me grow beyond the classroom.
+                </p>
+
+            </div>
+
+
+            <div class="hobbies-grid">
+
+
+                <!-- HOBBY 1 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">💻</div>
+
+                    <span class="hobby-number">01</span>
+
+                    <h3>Coding & Exploring Technology</h3>
+
+                    <p>
+                        Exploring new technologies, building projects,
+                        solving problems, and continuously learning.
+                    </p>
+
+                    <span class="hobby-tag">CREATIVITY & INNOVATION</span>
+
+                </article>
+
+
+                <!-- HOBBY 2 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">📚</div>
+
+                    <span class="hobby-number">02</span>
+
+                    <h3>Reading</h3>
+
+                    <p>
+                        Reading to gain knowledge, discover new ideas,
+                        and develop a broader perspective.
+                    </p>
+
+                    <span class="hobby-tag">KNOWLEDGE & GROWTH</span>
+
+                </article>
+
+
+                <!-- HOBBY 3 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">🏏</div>
+
+                    <span class="hobby-number">03</span>
+
+                    <h3>Playing Cricket</h3>
+
+                    <p>
+                        Enjoying cricket while developing teamwork,
+                        discipline, focus, and sportsmanship.
+                    </p>
+
+                    <span class="hobby-tag">TEAMWORK & DISCIPLINE</span>
+
+                </article>
+
+
+                <!-- HOBBY 4 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">✈️</div>
+
+                    <span class="hobby-number">04</span>
+
+                    <h3>Travelling</h3>
+
+                    <p>
+                        Exploring new places, experiencing different
+                        cultures, and creating memorable experiences.
+                    </p>
+
+                    <span class="hobby-tag">EXPLORATION & DISCOVERY</span>
+
+                </article>
+
+
+                <!-- HOBBY 5 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">🤝</div>
+
+                    <span class="hobby-number">05</span>
+
+                    <h3>Social Work</h3>
+
+                    <p>
+                        Contributing to community initiatives and
+                        participating in activities that help others.
+                    </p>
+
+                    <span class="hobby-tag">COMMUNITY & IMPACT</span>
+
+                </article>
+
+
+                <!-- HOBBY 6 -->
+
+                <article class="hobby-card">
+
+                    <div class="hobby-icon">🎧</div>
+
+                    <span class="hobby-number">06</span>
+
+                    <h3>Listening to Music</h3>
+
+                    <p>
+                        Enjoying music to relax, refresh my mind,
+                        stay motivated, and find inspiration.
+                    </p>
+
+                    <span class="hobby-tag">RELAXATION & INSPIRATION</span>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             CERTIFICATIONS SECTION
+        ============================================= -->
+
+        <section class="certifications-section section" id="certifications">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    07 / CERTIFICATIONS & ACHIEVEMENTS
+                </span>
+
+                <h2>
+                    Learning backed by
+                    <span class="gradient-text">experience.</span>
+                </h2>
+
+                <p>
+                    Professional learning and academic achievements.
+                </p>
+
+            </div>
+
+
+            <div class="certifications-grid">
+
+
+                <!-- EDUSKILLS CERTIFICATE -->
+
+                <article class="certification-card">
+
+                    <div class="certificate-image">
+
+                        <button
+                            class="certificate-preview-button"
+                            type="button"
+                            aria-label="View EduSkills internship certificate"
+                            data-certificate="assets/certificates/eduskills-certificate.png"
+                            data-alt="EduSkills Android Developer Virtual Internship Certificate">
+
+                            <img
+                                src="assets/certificates/eduskills-certificate.png"
+                                alt="EduSkills Android Developer Virtual Internship Certificate"
+                                loading="lazy"
+                            >
+
+                            <span class="certificate-view-label">
+                                VIEW CERTIFICATE ↗
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="certification-content">
+
+                        <span>VIRTUAL INTERNSHIP</span>
+
+                        <h3>
+                            Android Developer Virtual Internship
+                        </h3>
+
+                        <p>
+                            EduSkills · October 2025 - December 2025
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- IEEE CICN-2026 CERTIFICATE -->
+
+                <article class="certification-card">
+
+                    <div class="certificate-image">
+
+                        <button
+                            class="certificate-preview-button"
+                            type="button"
+                            aria-label="View IEEE CICN-2026 certificate"
+                            data-certificate="assets/certificates/ieee-certificate.png"
+                            data-alt="IEEE CICN-2026 Research Presentation Certificate">
+
+                            <img
+                                src="assets/certificates/ieee-certificate.png"
+                                alt="IEEE CICN-2026 Research Presentation Certificate"
+                                loading="lazy"
+                            >
+
+                            <span class="certificate-view-label">
+                                VIEW CERTIFICATE ↗
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="certification-content">
+
+                        <span>RESEARCH PRESENTATION</span>
+
+                        <h3>
+                            IEEE CICN-2026
+                        </h3>
+
+                        <p>
+                            Research Presentation · 2026
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             CONTACT SECTION
+        ============================================= -->
+
+        <section class="contact-section section" id="contact">
+
+            <div class="section-heading">
+
+                <span class="section-label">08 / GET IN TOUCH</span>
+
+                <h2>
+                    Let's build something
+                    <span class="gradient-text">together.</span>
+                </h2>
+
+                <p>
+                    Have an opportunity, project idea, or simply want to connect?
+                    Feel free to reach out.
+                </p>
+
+            </div>
+
+
+            <div class="contact-content">
+
+
+                <div class="contact-intro">
+
+                    <h3>
+                        Open to learning, collaboration,
+                        and new opportunities.
+                    </h3>
+
+                    <p>
+                        I'm always interested in connecting with developers,
+                        learning from others, and exploring opportunities
+                        to grow as a software developer.
+                    </p>
+
+
+                    <a href="mailto:pradhansudip576@gmail.com"
+                        class="contact-email">
+
+                        pradhansudip576@gmail.com ↗
+
+                    </a>
+
+                </div>
+
+
+                <div class="contact-links">
+
+
+                    <!-- EMAIL -->
+
+                    <a href="mailto:pradhansudip576@gmail.com"
+                        class="contact-card">
+
+                        <div>
+                            <span class="contact-card-label">EMAIL</span>
+                            <h4>Send me an email</h4>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+
+                    <!-- LINKEDIN -->
+
+                    <a href="https://www.linkedin.com/in/sudip-pradhan-s05022005/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card">
+
+                        <div>
+                            <span class="contact-card-label">LINKEDIN</span>
+                            <h4>Connect professionally</h4>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+
+                    <!-- GITHUB -->
+
+                    <a href="https://github.com/sudip989"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card">
+
+                        <div>
+                            <span class="contact-card-label">GITHUB</span>
+                            <h4>Explore my repositories</h4>
+                        </div>
+
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-bottom">
+
+                <span>THANKS FOR VISITING</span>
+                <span>LET'S KEEP BUILDING.</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ============================================
+         CERTIFICATE PREVIEW MODAL
+    ============================================= -->
+
+    <div
+        class="certificate-modal"
+        id="certificateModal"
+        role="dialog"
+        aria-modal="false"
+        aria-label="Certificate preview"
+        aria-hidden="true">
+
+        <button
+            class="certificate-modal-close"
+            id="certificateModalClose"
+            type="button"
+            aria-label="Close certificate preview">
+
+            &times;
+
+        </button>
+
+
+        <img
+            id="certificateModalImage"
+            alt="Certificate preview"
+        >
+
+    </div>
+
+
+    <!-- ============================================
+         FOOTER
+    ============================================= -->
+
+    <footer class="footer" aria-label="Site footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <a href="#home"
+                    class="footer-logo"
+                    aria-label="Sudip Pradhan, back to home">
+
+                    SUDIP<span>.</span>
+
+                </a>
+
+                <p class="footer-tagline">
+                    Building, learning, and creating one project at a time.
+                </p>
+
+            </div>
+
+
+            <div class="footer-meta">
+
+                <p class="footer-credit">
+                    Designed and developed by <strong>Sudip Pradhan</strong>.
+                </p>
+
+                <p class="footer-copyright">
+                    © 2026 Sudip Pradhan. All rights reserved.
+                </p>
+
+            </div>
+
+
+            <a href="#home" class="back-to-top">
+
+                <span>BACK TO TOP</span>
+                <span aria-hidden="true">↑</span>
+
+            </a>
+
+        </div>
+
+
+        <div class="footer-bottom-line">
+
+            <span>PYTHON &amp; WEB DEVELOPMENT</span>
+            <span>THANK YOU FOR VISITING</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ============================================
+         JAVASCRIPT
+    ============================================= -->
+
+    <script src="js/script.js"></script>
+
+    <script type="module" src="js/three-background.js"></script>
+
+</body>
+
+</html>
